@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#FBFBFB"/>
+  <meta name="description" content="Focusly Design System — интерактивная документация цветов, типографики, иконок и UI-компонентов."/>
+  <title>Focusly · Design System</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./styles.css"/>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="mobile-shade" id="mobile-shade" hidden></div>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Навигация по дизайн-системе">
+      <a class="brand" href="#/overview" aria-label="Focusly — главная">
+        <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24"><path d="M13 2 4.5 13h7l-1 9L20 10h-7l.5-8Z" fill="#D0EC47"/></svg></span>
+        <span>Focusly</span><span class="brand-bubble">DS</span>
+      </a>
+      <label class="nav-search-wrap"><span class="sr-only">Найти раздел</span><span class="search-prefix" data-icon="search"></span><input id="nav-search" type="search" placeholder="Найти компонент…" autocomplete="off"/><kbd>/</kbd></label>
+      <nav class="nav-scroll" id="navigation"></nav>
+      <div class="sidebar-foot">
+        <div class="sidebar-foot-icon" data-icon="sparkles"></div>
+        <div><strong>UI Library · v1.0</strong><small>Based on your Figma exports</small></div>
+      </div>
+    </aside>
+    <main class="main" id="main">
+      <header class="topbar">
+        <div class="topbar-left"><button class="mobile-menu icon-btn" id="mobile-menu" aria-label="Открыть меню" data-icon="menu"></button><span class="breadcrumbs">Design system <span class="crumb-sep">/</span> <strong id="current-breadcrumb">Overview</strong></span></div>
+        <div class="topbar-right"><span class="live-dot"><span class="dot-pulse"></span> Web library</span><a class="top-link" href="#/publish"><span data-icon="github"></span> GitHub Pages</a></div>
+      </header>
+      <div class="page" id="app" tabindex="-1"><div class="loading">Загружаем компоненты…</div></div>
+      <footer class="footer"><span>Focusly / Design System</span><span>Визуальная документация · HTML + CSS + JavaScript</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
